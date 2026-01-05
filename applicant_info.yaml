@@ -1,0 +1,187 @@
+# ============================================
+# YOUR JOB APPLICATION INFORMATION
+# ============================================
+#
+# INSTRUCTIONS:
+# 1. Replace all example text with YOUR real information
+# 2. Keep the structure exactly as shown (don't add/remove lines)
+# 3. Use SPACES for indentation (NOT tabs)
+# 4. Text must stay inside "quotes"
+# 5. If something breaks, validate at: https://www.yamllint.com
+#
+# REQUIRED vs OPTIONAL:
+# - [REQUIRED] = You must fill this in
+# - [OPTIONAL] = Leave as-is or delete the line if not needed
+#
+# ============================================
+
+# -----------------------
+# PERSONAL INFO [REQUIRED]
+# -----------------------
+personal:
+  full_name: "Jane Smith"                           # Your full name
+  email: "jane.smith@email.com"                     # Your email address
+  phone: "+1-416-555-1234"                          # Format: +1-XXX-XXX-XXXX
+  location:
+    city: "Toronto"                                 # [REQUIRED]
+    state_province: "Ontario"                       # [REQUIRED]
+    country: "Canada"                               # [REQUIRED]
+    street_address: "123 Main Street"               # [OPTIONAL] For cover letters
+    postal_code: "M5V 1A1"                          # [OPTIONAL]
+  linkedin_url: "https://linkedin.com/in/janesmith" # [OPTIONAL]
+  portfolio_url: "https://janesmith.com"            # [OPTIONAL]
+  github_url: "https://github.com/janesmith"        # [OPTIONAL]
+
+# -----------------------
+# JOB PREFERENCES [REQUIRED]
+# -----------------------
+job_preferences:
+  target_roles:                    # List roles you're looking for
+    - "Product Manager"
+    - "Associate Product Manager"
+    - "Senior Product Manager"
+  target_locations:                # Where you want to work
+    - "Remote"
+    - "Toronto, Canada"
+  experience_years: 5              # Total years of experience (number only)
+  work_authorization: "Authorized to work in Canada"  # Or: "Requires sponsorship"
+  willing_to_relocate: true        # true or false (lowercase, no quotes)
+
+# -----------------------
+# PROFESSIONAL SUMMARY [REQUIRED - at least one]
+# -----------------------
+# Write different summaries for different role types.
+# The AI will pick the right one based on the job.
+#
+professional_summary:
+  # For Product Manager roles
+  product_manager: |
+    Results-driven Product Manager with 5+ years of experience bridging
+    business stakeholders and engineering teams. Proven track record of
+    managing product roadmaps and leading Agile development that increased
+    product adoption by 40%. Strong technical foundation in software
+    development lifecycles and data-driven product strategy.
+
+  # For Design roles
+  product_designer: |
+    Senior Product Designer with 5+ years creating user-centered designs
+    for enterprise and consumer applications. Expert in design systems,
+    user research, and accessibility. Led teams that increased user
+    activation by 45% through data-driven design decisions.
+
+  # For entry-level PM roles
+  associate_pm: |
+    Ambitious product professional with strong analytical skills and
+    proven ability to increase user engagement through data-driven
+    decisions. Passionate about user-centric products with demonstrated
+    expertise in stakeholder collaboration and agile methodologies.
+
+# -----------------------
+# WORK EXPERIENCE [REQUIRED - at least one]
+# -----------------------
+# List your jobs from most recent to oldest.
+# Use specific numbers: "$500K revenue" not "increased revenue"
+#
+experience:
+  - company: "TechCorp Inc"
+    title: "Senior Product Manager"
+    location: "Toronto, Canada"
+    start_date: "January 2022"       # Format: "Month YYYY"
+    end_date: "Present"              # Or: "December 2024"
+    bullets:
+      - "Led product strategy for B2B SaaS platform, increasing customer activation by 45% and driving $500K in new revenue"
+      - "Managed product roadmap for 3 product lines, prioritizing features based on 50+ customer interviews"
+      - "Established design system reducing design-to-development handoff time by 60%"
+
+  - company: "StartupXYZ"
+    title: "Product Manager"
+    location: "San Francisco, USA"
+    start_date: "June 2019"
+    end_date: "December 2021"
+    bullets:
+      - "Designed fintech mobile app for 100K+ users, improving onboarding completion from 45% to 78%"
+      - "Collaborated with engineering to optimize payment flow, reducing transaction errors by 35%"
+      - "Conducted user research program with 40+ interviews identifying 3 critical feature gaps"
+
+  # Add more jobs as needed following the same format
+
+# -----------------------
+# EDUCATION [REQUIRED - at least one]
+# -----------------------
+education:
+  - institution: "University of Toronto"
+    degree: "Master of Business Administration"
+    field: "Business Administration"
+    graduation_date: "May 2023"
+    gpa: "3.8"                       # [OPTIONAL] - delete line if not needed
+    highlights:                      # [OPTIONAL] - delete section if not needed
+      - "Product Management specialization"
+
+  - institution: "McGill University"
+    degree: "Bachelor of Science"
+    field: "Computer Science"
+    graduation_date: "May 2017"
+
+# -----------------------
+# SKILLS [REQUIRED]
+# -----------------------
+# List skills by category. The AI will prioritize based on the job type.
+#
+skills:
+  product_management:
+    - "Product Roadmapping"
+    - "Requirements Gathering"
+    - "Stakeholder Management"
+    - "Product Strategy"
+    - "User Story Writing"
+
+  agile_tools:
+    - "Scrum"
+    - "Jira"
+    - "Confluence"
+    - "Notion"
+
+  technical:
+    - "SQL"
+    - "HTML/CSS"
+    - "JavaScript"
+    - "APIs/REST"
+
+  analytics:
+    - "Google Analytics"
+    - "Mixpanel"
+    - "A/B Testing"
+
+  design:                            # [OPTIONAL] - for design roles
+    - "Figma"
+    - "User Research"
+    - "Prototyping"
+
+# -----------------------
+# CERTIFICATIONS [OPTIONAL]
+# -----------------------
+# Delete this entire section if you have no certifications
+#
+certifications:
+  - name: "Product Management Certificate"
+    issuer: "Product School"
+    date: "2023"
+
+  - name: "Certified Scrum Product Owner"
+    issuer: "Scrum Alliance"
+    date: "2022"
+
+# -----------------------
+# PROJECTS [OPTIONAL]
+# -----------------------
+# Side projects, open source, or notable work
+# Delete this entire section if not needed
+#
+projects:
+  - name: "Personal Finance App"
+    description: "Built a budgeting app with 5K monthly active users"
+    technologies:
+      - "React Native"
+      - "Node.js"
+    url: "https://github.com/janesmith/finance-app"
+    impact: "Featured on Product Hunt"

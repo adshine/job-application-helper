@@ -1,0 +1,109 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Professional Cover Letter Template
+%
+% This template creates a clean, professional cover letter
+% that complements the resume template.
+%
+% Features:
+% - Standard business letter format
+% - ATS-compatible structure
+% - Professional typography
+% - Proper spacing and margins
+%
+% Usage:
+% Replace all {PLACEHOLDER} values with actual content
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[11pt,letterpaper]{letter}
+
+%----------------------------------------------------------------------------------------
+% PACKAGES AND CONFIGURATION
+%----------------------------------------------------------------------------------------
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}  % Matches resume font
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+% Define colors (match resume)
+\definecolor{primary}{RGB}{0, 51, 102}
+
+% Hyperlink setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary
+}
+
+% Letter specific formatting
+\longindentation=0pt
+
+%----------------------------------------------------------------------------------------
+% SENDER INFORMATION
+%----------------------------------------------------------------------------------------
+
+\signature{{FULL_NAME}}
+
+\address{
+    {FULL_NAME}\\
+    {STREET_ADDRESS}\\
+    {CITY}, {STATE} {POSTAL_CODE}\\
+    {EMAIL}\\
+    {PHONE}
+}
+
+%----------------------------------------------------------------------------------------
+% DOCUMENT CONTENT
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+\begin{letter}{
+    {COMPANY_NAME}\\
+    {COMPANY_ADDRESS}
+}
+
+\opening{Dear Hiring Team,}
+
+%----------------------------------------------------------------------------------------
+% OPENING PARAGRAPH
+% Purpose: Hook + Why this specific company/role
+% Length: 2-3 sentences
+%----------------------------------------------------------------------------------------
+
+{OPENING_PARAGRAPH}
+
+%----------------------------------------------------------------------------------------
+% BODY PARAGRAPH 1
+% Purpose: Most relevant achievement with metrics
+% Length: 3-4 sentences
+% Formula: At [Company], I [accomplished X] as measured by [Y metric] by [doing Z]
+%----------------------------------------------------------------------------------------
+
+{BODY_PARAGRAPH_1}
+
+%----------------------------------------------------------------------------------------
+% BODY PARAGRAPH 2
+% Purpose: Supporting achievement showing transferable skills
+% Length: 3-4 sentences
+%----------------------------------------------------------------------------------------
+
+{BODY_PARAGRAPH_2}
+
+%----------------------------------------------------------------------------------------
+% CLOSING PARAGRAPH
+% Purpose: Call to action + Enthusiasm
+% Length: 2-3 sentences
+%----------------------------------------------------------------------------------------
+
+{CLOSING_PARAGRAPH}
+
+\closing{Sincerely,}
+
+\end{letter}
+
+\end{document}

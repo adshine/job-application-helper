@@ -1,0 +1,8 @@
+# This folder contains generated job applications
+# Each application gets its own subfolder:
+# jobs/[Company] - [Role]/
+#   ├── job_description.txt
+#   ├── resume.tex / .pdf
+#   ├── cover_letter.tex / .pdf
+#   ├── application_notes.md
+#   └── DRAFT_REVIEW.md

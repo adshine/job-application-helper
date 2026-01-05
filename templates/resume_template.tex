@@ -1,0 +1,161 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% ATS-Optimized Professional Resume Template
+%
+% This template is designed for maximum ATS compatibility while
+% maintaining professional appearance.
+%
+% Features:
+% - Single column layout (ATS-friendly)
+% - Standard section headers
+% - No tables, graphics, or images
+% - ATS-safe fonts
+% - Proper date formatting
+%
+% Usage:
+% Replace all {PLACEHOLDER} values with actual content
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[11pt,letterpaper]{article}
+
+%----------------------------------------------------------------------------------------
+% PACKAGES AND CONFIGURATION
+%----------------------------------------------------------------------------------------
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}  % ATS-safe Helvetica font
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage[margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+% Define colors (optional - can be removed for plain black)
+\definecolor{primary}{RGB}{0, 51, 102}  % Professional navy blue
+\definecolor{accent}{RGB}{0, 0, 0}       % Black for text
+
+% Hyperlink setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+    pdfauthor={{FULL_NAME}},
+    pdftitle={{FULL_NAME} - Resume}
+}
+
+% Remove page numbers for single-page resume
+\pagenumbering{gobble}
+
+% Section formatting
+\usepackage{titlesec}
+\titleformat{\section}
+    {\large\bfseries\color{primary}}
+    {}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{12pt}{8pt}
+
+% List formatting for bullets
+\setlist[itemize]{
+    leftmargin=*,
+    itemsep=2pt,
+    parsep=0pt,
+    topsep=4pt
+}
+
+%----------------------------------------------------------------------------------------
+% DOCUMENT CONTENT
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+% HEADER - Contact Information (in main body, not header/footer)
+%----------------------------------------------------------------------------------------
+
+\begin{center}
+    {\LARGE\textbf{{FULL_NAME}}}\\[4pt]
+    {EMAIL} $\cdot$ {PHONE} $\cdot$ {CITY}, {STATE}\\[2pt]
+    \href{{LINKEDIN_URL}}{LinkedIn} $\cdot$
+    \href{{PORTFOLIO_URL}}{Portfolio} $\cdot$
+    \href{{GITHUB_URL}}{GitHub}
+\end{center}
+
+%----------------------------------------------------------------------------------------
+% PROFESSIONAL SUMMARY
+%----------------------------------------------------------------------------------------
+
+\section{Professional Summary}
+
+{PROFESSIONAL_SUMMARY}
+
+%----------------------------------------------------------------------------------------
+% SKILLS
+%----------------------------------------------------------------------------------------
+
+\section{Skills}
+
+\textbf{Product Management:} {PM_SKILLS}\\
+\textbf{Tools \& Platforms:} {TOOLS}\\
+\textbf{Technical:} {TECHNICAL_SKILLS}\\
+\textbf{Design:} {DESIGN_SKILLS}
+
+%----------------------------------------------------------------------------------------
+% PROFESSIONAL EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+\section{Professional Experience}
+
+%--- Experience Entry 1 ---
+\textbf{{JOB_TITLE_1}} \hfill {START_DATE_1} -- {END_DATE_1}\\
+\textit{{COMPANY_1}} -- {LOCATION_1}
+
+\begin{itemize}
+    \item {BULLET_1_1}
+    \item {BULLET_1_2}
+    \item {BULLET_1_3}
+    \item {BULLET_1_4}
+\end{itemize}
+
+%--- Experience Entry 2 ---
+\textbf{{JOB_TITLE_2}} \hfill {START_DATE_2} -- {END_DATE_2}\\
+\textit{{COMPANY_2}} -- {LOCATION_2}
+
+\begin{itemize}
+    \item {BULLET_2_1}
+    \item {BULLET_2_2}
+    \item {BULLET_2_3}
+\end{itemize}
+
+%--- Experience Entry 3 ---
+\textbf{{JOB_TITLE_3}} \hfill {START_DATE_3} -- {END_DATE_3}\\
+\textit{{COMPANY_3}} -- {LOCATION_3}
+
+\begin{itemize}
+    \item {BULLET_3_1}
+    \item {BULLET_3_2}
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+% EDUCATION
+%----------------------------------------------------------------------------------------
+
+\section{Education}
+
+\textbf{{DEGREE_1}} -- {FIELD_1} \hfill {GRADUATION_DATE_1}\\
+\textit{{SCHOOL_1}}
+
+\textbf{{DEGREE_2}} -- {FIELD_2} \hfill {GRADUATION_DATE_2}\\
+\textit{{SCHOOL_2}}
+
+%----------------------------------------------------------------------------------------
+% CERTIFICATIONS (Optional)
+%----------------------------------------------------------------------------------------
+
+\section{Certifications}
+
+\begin{itemize}[label={},leftmargin=0pt]
+    \item \textbf{{CERT_1}} -- {CERT_ISSUER_1} ({CERT_DATE_1})
+    \item \textbf{{CERT_2}} -- {CERT_ISSUER_2} ({CERT_DATE_2})
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,247 @@
+# Role Relevance Mappings
+# Defines which keywords are relevant or irrelevant for each role type
+
+product_manager:
+  relevant:
+    core_skills:
+      - product roadmap
+      - product strategy
+      - product vision
+      - product discovery
+      - product development
+      - product lifecycle
+      - go-to-market
+      - market research
+      - competitive analysis
+      - customer development
+
+    stakeholder:
+      - stakeholder management
+      - cross-functional
+      - executive communication
+      - c-suite
+      - business stakeholders
+      - engineering collaboration
+
+    agile:
+      - agile
+      - scrum
+      - kanban
+      - sprint planning
+      - backlog grooming
+      - backlog management
+      - user stories
+      - epics
+      - release planning
+      - retrospective
+
+    research:
+      - user research
+      - customer discovery
+      - user interviews
+      - customer feedback
+      - voice of customer
+      - market validation
+      - product-market fit
+
+    requirements:
+      - requirements gathering
+      - PRD
+      - product requirements document
+      - MRD
+      - BRD
+      - functional requirements
+      - specification
+      - acceptance criteria
+
+    tools:
+      - jira
+      - confluence
+      - notion
+      - trello
+      - asana
+      - monday.com
+      - productboard
+      - aha!
+      - roadmunk
+      - miro
+      - figma  # For PM collaboration
+
+    metrics:
+      - KPIs
+      - OKRs
+      - metrics
+      - north star metric
+      - analytics
+      - A/B testing
+      - data-driven
+      - conversion
+      - retention
+      - engagement
+      - NPS
+      - CSAT
+
+    business:
+      - business case
+      - ROI
+      - revenue
+      - pricing strategy
+      - monetization
+      - business model
+      - P&L
+
+  irrelevant:
+    infrastructure:
+      - kubernetes
+      - docker
+      - terraform
+      - AWS infrastructure
+      - DevOps
+      - CI/CD pipelines
+      - system administration
+      - network configuration
+
+    deep_technical:
+      - machine learning algorithms  # Unless AI PM
+      - neural networks
+      - deep learning
+      - circuit design
+      - FPGA
+      - embedded systems
+      - kernel development
+
+    security:
+      - penetration testing
+      - security audits
+      - vulnerability assessment
+      - SOC compliance
+      - SIEM
+
+    sales:
+      - sales quotas
+      - cold calling
+      - lead generation
+      - prospecting
+      - closing deals
+      - territory management
+
+ux_designer:
+  relevant:
+    core_skills:
+      - user experience
+      - UX design
+      - UI design
+      - interaction design
+      - visual design
+      - information architecture
+      - user-centered design
+      - human-centered design
+
+    tools:
+      - figma
+      - sketch
+      - adobe xd
+      - invision
+      - framer
+      - principle
+      - axure
+      - balsamiq
+      - zeplin
+      - abstract
+
+    research:
+      - user research
+      - usability testing
+      - user interviews
+      - contextual inquiry
+      - card sorting
+      - tree testing
+      - A/B testing
+      - heuristic evaluation
+      - surveys
+      - personas
+      - journey mapping
+
+    deliverables:
+      - wireframes
+      - prototypes
+      - mockups
+      - user flows
+      - site maps
+      - design systems
+      - component libraries
+      - style guides
+      - design tokens
+
+    accessibility:
+      - accessibility
+      - WCAG
+      - a11y
+      - screen readers
+      - inclusive design
+      - ADA compliance
+
+    frontend:
+      - HTML
+      - CSS
+      - responsive design
+      - mobile-first
+      - design handoff
+
+  irrelevant:
+    backend:
+      - backend development
+      - database administration
+      - server-side
+      - API development
+      - microservices
+
+    devops:
+      - DevOps
+      - CI/CD
+      - deployment
+      - infrastructure
+      - cloud architecture
+
+    data_science:
+      - machine learning
+      - data science
+      - statistical modeling
+      - data engineering
+      - ETL
+
+    security:
+      - cybersecurity
+      - penetration testing
+      - security engineering
+
+associate_product_manager:
+  # Same as product_manager but with emphasis on learning
+  relevant:
+    # Include all product_manager relevant keywords
+    learning:
+      - mentorship
+      - growth opportunity
+      - rotational program
+      - APM program
+      - training program
+      - career development
+      - leadership development
+
+  # More lenient on experience requirements
+  experience_modifiers:
+    acceptable:
+      - 0-2 years
+      - 1-3 years
+      - entry level
+      - early career
+      - new grad
+      - recent graduate
+      - internship experience
+
+    red_flag:
+      - 5+ years
+      - 7+ years
+      - 10+ years
+      - senior level experience
+      - extensive experience

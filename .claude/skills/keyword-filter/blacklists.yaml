@@ -1,0 +1,135 @@
+# Keyword Filter Blacklists
+# These terms are flagged when found in job descriptions
+
+buzzwords:
+  low_severity:
+    - rockstar
+    - ninja
+    - guru
+    - wizard
+    - unicorn
+    - jedi
+    - superhero
+    - champion
+    - evangelist
+    - synergy
+    - leverage
+    - paradigm shift
+    - disrupt
+    - pivot
+    - bandwidth
+    - circle back
+    - low-hanging fruit
+    - move the needle
+    - boil the ocean
+    - drink the kool-aid
+    - game-changer
+    - best-in-class
+    - cutting-edge
+    - world-class
+    - next-gen
+
+  medium_severity:
+    - self-starter  # Often means no training/support
+    - go-getter
+    - hustler
+    - grinder
+    - wear many hats  # Often means understaffed
+    - fast-paced environment  # Often means chaotic
+    - work hard play hard  # Often means overwork
+    - like a family  # Boundary issues red flag
+    - passionate about excellence  # Vague filler
+    - dynamic environment  # Means disorganized
+    - startup mentality  # At non-startup = underpaid
+    - entrepreneurial spirit  # Expects unpaid overtime
+    - hit the ground running  # No onboarding
+    - comfortable with ambiguity  # No clear direction
+    - high-pressure environment  # Constant stress
+
+compensation_red_flags:
+  - unlimited PTO  # Often means no PTO tracking = less taken
+  - competitive salary  # Without range = likely lowball
+  - competitive compensation
+  - compensation commensurate with experience  # Won't commit
+  - equity-heavy compensation  # Low base salary
+  - negotiable salary  # At application stage = red flag
+  - DOE  # Depends on experience = won't commit
+  - OTE  # On-target earnings = commission-based
+
+scam_indicators:
+  critical:
+    - send SSN
+    - send social security
+    - bank account details required
+    - pay for training
+    - pay for equipment
+    - pay for background check
+    - wire transfer
+    - money order
+    - cryptocurrency payment
+    - guaranteed income
+    - unlimited earning potential
+    - no experience necessary  # For senior roles
+    - start immediately no interview
+    - work from anywhere no requirements
+    - make money from home
+    - be your own boss
+
+  high:
+    - personal email domain for business  # gmail, yahoo, hotmail
+    - no company website
+    - no physical address
+    - apply within 24 hours  # Pressure tactic
+    - this opportunity won't last
+    - exclusive opportunity
+    - selected from database
+    - you've been chosen
+    - commission only
+    - 1099 contractor disguised as employee
+    - MLM
+    - network marketing
+    - direct sales opportunity
+
+inflated_requirements:
+  patterns:
+    - "10+ years" with "associate" in title
+    - "10+ years" with "junior" in title
+    - "10+ years" with "entry" in title
+    - "PhD required" for non-research roles
+    - "expert in 10+ technologies"
+    - "5+ years" with technology < 5 years old
+    - "must have" repeated 10+ times
+    - "required" for every single item
+    - experience with internal proprietary tools
+
+  known_impossible:
+    - "10 years Swift experience"  # Swift is from 2014
+    - "10 years Kubernetes experience"  # K8s is from 2014
+    - "8 years React experience for senior"  # React is from 2013
+    - "5 years GPT experience"  # GPT-3 is from 2020
+    - "5 years ChatGPT experience"  # ChatGPT is from 2022
+    - "10 years TensorFlow"  # TensorFlow is from 2015
+    - "8 years Docker experience"  # Docker is from 2013
+
+toxic_culture_indicators:
+  - thick skin required
+  - not for the faint of heart
+  - brutal honesty culture
+  - we fight hard
+  - politics-free zone  # Often means complaints ignored
+  - no drama  # Often means legitimate concerns dismissed
+  - leave personal life at door
+  - 24/7 availability expected
+  - always on
+  - crunch time is normal
+  - work hard or go home
+  - if you can't handle heat
+  - we move fast and break things
+  - no work-life balance
+
+diversity_red_flags:
+  - culture fit emphasis  # Can mask discrimination
+  - "young and dynamic team"  # Age discrimination
+  - "digital native"  # Age discrimination
+  - "recent graduate preferred"  # Age discrimination
+  - "must be local"  # Without remote option for remote-capable roles
